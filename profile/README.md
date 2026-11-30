@@ -1,0 +1,38 @@
+<p align="center">
+  <a href="https://northbloom.pages.dev/en/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/northbloomhq/.github/main/profile/northbloom-wordmark-mono-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/northbloomhq/.github/main/profile/northbloom-wordmark-mono-light.svg">
+      <img src="https://raw.githubusercontent.com/northbloomhq/.github/main/profile/northbloom-wordmark-mono-light.svg" alt="Northbloom logo" width="320">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><strong>Grow forward.</strong></p>
+
+## Your product and IT, one step further.
+
+We advise, build and improve for Danish small and mid-sized companies.
+
+| Plan | Build | Run |
+|---|---|---|
+| **Consulting**<br>A developer looks at your product or IT and gives you a clear plan for what to do next. | **Product development**<br>We build a new product, or improve the one you already have. | **IT services**<br>We help keep your systems, tools and infrastructure running smoothly. |
+
+## How we work
+
+1. **Talk.** You tell us what you need.
+2. **Plan.** A plan in plain words, and a price: hourly, daily or fixed.
+3. **Build.** Working software, delivered in small steps you can follow.
+4. **Hand over.** You get the code, the documentation and the access.
+
+## Public repositories
+
+| Repository | What it is |
+|---|---|
+| [embedded](https://github.com/northbloomhq/embedded) | Our base for device firmware in Rust: a driver per chip, logic and screens that also run on a PC, board support, and three devices built from them. |
+
+## Start a project
+
+The first meeting is free, online or in person. We reply within one business day.
+
+[Start a project](https://northbloom.pages.dev/en/contact/#contact) · [northbloom.pages.dev](https://northbloom.pages.dev/en/) · [På dansk](https://northbloom.pages.dev/da/)
