@@ -12,11 +12,16 @@
 
 ## Your product and IT, one step further.
 
-We advise, build and improve for Danish small and mid-sized companies.
+We advise, build and improve for small and mid-sized companies.
 
-| Plan | Build | Run |
-|---|---|---|
-| **Consulting**<br>A developer looks at your product or IT and gives you a clear plan for what to do next. | **Product development**<br>We build a new product, or improve the one you already have. | **IT services**<br>We help keep your systems, tools and infrastructure running smoothly. |
+**Plan · Consulting**<br>
+A developer looks at your product or IT and gives you a clear plan for what to do next.
+
+**Build · Product development**<br>
+We build a new product, or improve the one you already have.
+
+**Run · IT services**<br>
+We help keep your systems, tools and infrastructure running smoothly.
 
 ## How we work
 
