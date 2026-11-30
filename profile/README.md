@@ -30,6 +30,7 @@ We advise, build and improve for Danish small and mid-sized companies.
 | Repository | What it is |
 |---|---|
 | [embedded](https://github.com/northbloomhq/embedded) | Our base for device firmware in Rust: a driver per chip, logic and screens that also run on a PC, board support, and three devices built from them. |
+| [notion-claude-bridge](https://github.com/northbloomhq/notion-claude-bridge) | A task on a Notion board comes back as a pull request with a preview site: the coding agent works in a sandbox without credentials, and a person reviews and merges. |
 
 ## Start a project
 
