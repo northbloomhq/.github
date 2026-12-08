@@ -36,6 +36,8 @@ We help keep your systems, tools and infrastructure running smoothly.
 |---|---|
 | [embedded](https://github.com/northbloomhq/embedded) | Our base for device firmware in Rust: a driver per chip, logic and screens that also run on a PC, board support, and three devices built from them. |
 | [notion-claude-bridge](https://github.com/northbloomhq/notion-claude-bridge) | A task on a Notion board comes back as a pull request with a preview site: the coding agent works in a sandbox without credentials, and a person reviews and merges. |
+| [mona-starter-kit](https://github.com/northbloomhq/mona-starter-kit) | Archive from 2019: a TypeScript front-end starter with Material-UI, Next.js and Apollo. Kept for reference, not maintained. |
+| [kats](https://github.com/northbloomhq/kats) | Archive from 2019: a GraphQL API starter in TypeScript with Prisma, Nexus and JWT login. Kept for reference, not maintained. |
 
 ## Start a project
 
