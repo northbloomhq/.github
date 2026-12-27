@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://northbloom.pages.dev/en/">
+  <a href="https://northbloomhq.com/en/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/northbloomhq/.github/main/profile/northbloom-wordmark-mono-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/northbloomhq/.github/main/profile/northbloom-wordmark-mono-light.svg">
@@ -43,4 +43,4 @@ We help keep your systems, tools and infrastructure running smoothly.
 
 The first meeting is free, online or in person. We reply within one business day.
 
-[Start a project](https://northbloom.pages.dev/en/contact/#contact) · [northbloom.pages.dev](https://northbloom.pages.dev/en/) · [På dansk](https://northbloom.pages.dev/da/)
+[Start a project](https://northbloomhq.com/en/contact/#contact) · [northbloomhq.com](https://northbloomhq.com/en/) · [På dansk](https://northbloomhq.com/da/)
